@@ -1,0 +1,47 @@
+{
+  "patch": "27.1 (Season 2027 PBE)",
+  "source": "https://riftaid.com/season-2027/items-runes",
+  "rankedRushCalculator": "https://riftaid.com/season-2027/ranked-rush",
+  "newItems": [
+    {
+      "name": "Fatetaker",
+      "gold": 3200,
+      "stats": {
+        "attackSpeedPct": 40,
+        "armor": 50
+      },
+      "passive": "Spectral Severance (3-hit magic damage, heal & slow)"
+    },
+    {
+      "name": "Gravescourge",
+      "gold": 2500,
+      "stats": {
+        "ad": 50,
+        "lethality": 15,
+        "moveSpeedPct": 5
+      },
+      "active": "Summons fog-of-war Mistwraiths (reveal & slow; scales speed on takedowns; +1 wraith at 5 unique takedowns)"
+    },
+    {
+      "name": "Lifebloom Crown",
+      "gold": 3000,
+      "stats": {
+        "ap": 80,
+        "abilityHaste": 20,
+        "omnivampPct": 10
+      },
+      "passive": "+10-40 bonus AP above 70% HP + overheal spawns 1-4 Spring Faeries (up to 400 shield)"
+    }
+  ],
+  "keystones": {
+    "Kleptomancy": {
+      "tree": "Inspiration",
+      "rareReward": "Master Thief's Calling Card (-7% permanent shop discount on all items)"
+    },
+    "Titanborn": {
+      "tree": "Resolve",
+      "ramp": "+1% Armor & MR/sec up to 7 stacks (+7%)",
+      "maxEffect": "+15% size & 3.5% Max HP melee AoE shockwave + 50% slow (7s CD)"
+    }
+  }
+}

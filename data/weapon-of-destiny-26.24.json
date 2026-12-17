@@ -1,0 +1,94 @@
+{
+  "patch": "26.24",
+  "source": "https://riftaid.com/weapon-of-destiny",
+  "takedownGoldBonus": 200,
+  "totalVerifiedItems": 59,
+  "goldPerStatPoint": {
+    "AP": 20,
+    "AD": 33.33,
+    "AttackSpeedPct": 25,
+    "CritChancePct": 40,
+    "CritDamagePct": 166.67,
+    "Lethality": 50,
+    "ArmorPenPct": 66.67,
+    "FlatMagicPen": 66.67,
+    "MagicPenPct": 111.11,
+    "AbilityHaste": 50,
+    "Health": 2.6,
+    "Armor": 20,
+    "MagicResist": 20,
+    "LifestealPct": 40,
+    "OmnivampPct": 40,
+    "MoveSpeedPct": 66.67,
+    "HealShieldPowerPct": 50,
+    "Mana": 1
+  },
+  "nonScalableStats": [
+    "Tenacity",
+    "Base Health Regen",
+    "Base Mana Regen",
+    "Flat Boot Move Speed",
+    "Passive-Granted Haste"
+  ],
+  "topAnchors": [
+    {
+      "name": "Endless Hunger",
+      "tier": "S+",
+      "scalableStats": [
+        "AD",
+        "Omnivamp",
+        "AH"
+      ],
+      "bestChampCount": 30
+    },
+    {
+      "name": "Rabadon's Deathcap",
+      "tier": "S+",
+      "scalableStats": [
+        "AP"
+      ],
+      "gainPerKill": "+10 AP (+13 effective AP)",
+      "bestChampCount": 29
+    },
+    {
+      "name": "Shadowflame",
+      "tier": "S+",
+      "scalableStats": [
+        "AP",
+        "Flat Magic Pen"
+      ],
+      "gainPerKill": "+5.0 AP & +1.5 Flat MPen"
+    },
+    {
+      "name": "Serpent's Fang",
+      "tier": "S+",
+      "scalableStats": [
+        "AD",
+        "Lethality"
+      ],
+      "gainPerKill": "+3.0 AD & +2.0 Lethality"
+    },
+    {
+      "name": "Spear of Shojin",
+      "tier": "S+",
+      "scalableStats": [
+        "AD",
+        "HP"
+      ],
+      "note": "25 Basic AH is passive-granted -> 0g AH waste"
+    },
+    {
+      "name": "Warmog's Armor",
+      "tier": "S+",
+      "scalableStats": [
+        "HP"
+      ],
+      "gainPerKill": "+76.9 HP (Base HP Regen ignored)"
+    }
+  ],
+  "edgeCaseRules": [
+    "Quest: Wooglet's Witchcap transfers stored stacks to the next eligible Legendary item.",
+    "Quest: Ultra Hydra retains and continues scaling all Weapon of Destiny stacks.",
+    "Pandora's Box retains all accumulated +200g bonus stats permanently while halting future stack growth."
+  ]
+}
